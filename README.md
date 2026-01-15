@@ -32,4 +32,7 @@ We implemented and compared two models to predict league rankings:
 * **Quality Assurance:** 68% Test Coverage using `pytest`.
 
 ## Authors
-Project carried out at **ENSAI**.
+Mohamed Douzi
+Alexandre Gasowski
+Elhadj Fall
+Chahid Elhamouti
